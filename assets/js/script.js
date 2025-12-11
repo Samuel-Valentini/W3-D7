@@ -6,7 +6,6 @@ toInsertButton.onclick = function () {
   if (input.value !== "") {
     const newLi = document.createElement("li");
     const newDiv = document.createElement("div");
-    newDiv.className = "not-completed";
     newDiv.innerHTML =
       '<i class="fa-regular fa-circle iconNC"></i><i class="fa-solid fa-circle-check iconC"></i> ' +
       input.value +
@@ -17,18 +16,8 @@ toInsertButton.onclick = function () {
     const newElementPositionDiv = document.querySelector("#toDoList ul li:last-of-type");
     console.log(newElementPositionDiv);
     newElementPositionDiv.appendChild(newDiv);
+    newDiv.onclick = function () {
+      newDiv.classList.toggle("completed");
+    };
   }
 };
-
-const notCompleted = document.querySelectorAll(".not-completed");
-
-console.log(notCompleted);
-
-notCompleted.forEach((div) => {
-  div.addEventListener("click", function () {
-    div.classList.remove("not-completed");
-    div.classList.add("completed");
-  });
-});
-
-const completed = document.getElementsByClassName("completed");

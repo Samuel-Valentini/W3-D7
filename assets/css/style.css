@@ -36,12 +36,12 @@ li div:nth-of-type(1) {
   color: Red;
 }
 
-.not-completed .iconC {
-  display: none;
-  color: Red;
+.completed .iconC {
+  display: contents;
 }
 
-.not-completed {
+.iconC {
+  display: none;
 }
 
 #toDoList div {
