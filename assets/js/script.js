@@ -2,9 +2,8 @@ console.log("online");
 const input = document.getElementById("toInsert");
 const toInsertButton = document.getElementById("toInsertButton");
 
-toInsertButton.onclick = function (event) {
+toInsertButton.onclick = function () {
   if (input.value !== "") {
-    console.log(event);
     const newLi = document.createElement("li");
     const newDiv = document.createElement("div");
     newDiv.className = "not-completed";
@@ -20,3 +19,16 @@ toInsertButton.onclick = function (event) {
     newElementPositionDiv.appendChild(newDiv);
   }
 };
+
+const notCompleted = document.querySelectorAll(".not-completed");
+
+console.log(notCompleted);
+
+notCompleted.forEach((div) => {
+  div.addEventListener("click", function () {
+    div.classList.remove("not-completed");
+    div.classList.add("completed");
+  });
+});
+
+const completed = document.getElementsByClassName("completed");
