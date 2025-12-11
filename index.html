@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task list - Cose da fare</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <h1>Lista di cose da fare</h1>
+    <div class="insertblock">
+      <div>Aggiungi una nuova cosa da fare.</div>
+      <div><input type="text" id="toInsert" /><input type="button" id="toInsertButton" value="inserisci" /></div>
+    </div>
+    <div id="toDoList">
+      <ul>
+        <li>
+          <div class="not-completed">
+            <i class="fa-regular fa-circle iconNC"></i><i class="fa-solid fa-circle-check iconC"></i> Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Numquam temporibus, labore unde dolor laborum doloremque recusandae deleniti nam nobis consectetur laboriosam nemo aliquam modi officia, earum totam
+            quaerat facere et.
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div id="reset">
+      <div><i class="fa-solid fa-ban"></i></div>
+      <div><i class="fa-regular fa-clipboard"></i></div>
+      <div><i class="fa-solid fa-clipboard-check"></i></div>
+    </div>
+
+    <!-- <i class="fa-solid fa-angles-right"></i> https://fontawesome.com/search?ic=free-collection -->
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>

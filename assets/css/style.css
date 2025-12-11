@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h6,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+li div:nth-of-type(1) {
+  width: 85%;
+}
+
+.insertblock {
+  text-align: center;
+}
+
+.completed {
+  text-decoration: line-through;
+}
+
+.completed .iconNC {
+  display: none;
+  color: Red;
+}
+
+.not-completed .iconC {
+  display: none;
+  color: Red;
+}
+
+.not-completed {
+}
+
+#toDoList div {
+  display: inline-block;
+  vertical-align: top;
+}
+
+#reset {
+  text-align: center;
+  font-size: 2em;
+}
+
+#reset div {
+  display: inline-block;
+  vertical-align: center;
+}
