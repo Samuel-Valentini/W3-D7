@@ -8,7 +8,10 @@ toInsertButton.onclick = function (event) {
     const newLi = document.createElement("li");
     const newDiv = document.createElement("div");
     newDiv.className = "not-completed";
-    newDiv.innerHTML = '<i class="fa-regular fa-circle iconNC"></i><i class="fa-solid fa-circle-check iconC"></i> ' + input.value;
+    newDiv.innerHTML =
+      '<i class="fa-regular fa-circle iconNC"></i><i class="fa-solid fa-circle-check iconC"></i> ' +
+      input.value +
+      ' </div><div><input type="button" class="eraserButton" value="elimina" />';
     input.value = "";
     const newElementPosition = document.querySelector("#toDoList ul");
     newElementPosition.appendChild(newLi);
