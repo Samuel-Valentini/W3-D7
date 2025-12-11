@@ -47,6 +47,7 @@ li div:nth-of-type(1) {
 #toDoList div {
   display: inline-block;
   vertical-align: top;
+  padding-inline: auto;
 }
 
 #reset {
@@ -57,4 +58,10 @@ li div:nth-of-type(1) {
 #reset div {
   display: inline-block;
   vertical-align: center;
+}
+
+#eraser,
+#voider,
+#compilator {
+  cursor: pointer;
 }
